@@ -27,6 +27,8 @@ p,ul,ol{margin:0 0 1rem;max-width:44rem}
 .unirse .btn{font-size:1.1rem;padding:.85rem 1.4rem;display:inline-flex;align-items:center;gap:.5rem}
 .btn-wa{background:#1B7F5C}
 .btn-wa:hover{background:var(--tinta)}
+.migas{font-size:.92rem;color:var(--gris);margin:0 0 .8rem}
+.migas a{color:var(--gris)}
 /* cabeza de página: la respuesta va en un globo de diálogo, como el logotipo */
 .page-head{padding:2.6rem 0 2.2rem}
 .page-head h1{max-width:20ch}
