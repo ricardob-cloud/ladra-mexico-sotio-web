@@ -44,6 +44,13 @@ figcaption{font-size:.85rem;color:var(--gris);margin-top:.45rem}
 .galeria{list-style:none;padding:0;margin:0 0 1rem;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1rem}
 .galeria figcaption{font-weight:800;color:var(--tinta);font-size:.95rem}
 .razas li img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--linea);border-radius:.6rem;margin:0 0 .55rem}
+.portada{list-style:none;padding:0;margin:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem}
+.portada li{background:var(--papel);border:2px solid var(--tinta);border-radius:1rem 1rem 1rem .25rem;overflow:hidden}
+.portada a{display:block;text-decoration:none;color:var(--tinta)}
+.portada img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--linea)}
+.portada strong{display:block;font:800 1.3rem/1.2 "Baloo 2",Nunito,sans-serif;padding:.7rem 1rem 0}
+.portada a:hover strong{color:var(--barro);text-decoration:underline}
+.portada p{margin:.2rem 0 0;padding:0 1rem .9rem;font-size:.95rem;color:var(--gris)}
 /* bandas */
 .band{padding:2rem 0;border-top:1px solid var(--linea)}
 .band:nth-of-type(even){background:var(--papel)}
