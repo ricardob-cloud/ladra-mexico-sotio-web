@@ -96,3 +96,9 @@ footer ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.2rem
 footer p{max-width:none}
 @media (max-width:40rem){.top nav ul{gap:.1rem .9rem}.brand img{height:38px}tbody th{width:auto}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* fichas del directorio */
+.fichas{list-style:none;padding:0;margin:0 0 1.5rem;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1rem}
+.fichas li{background:var(--papel);border:2px solid var(--tinta);border-radius:1rem 1rem 1rem .25rem;padding:.9rem 1rem}
+.fichas strong{display:block;font:800 1.2rem/1.2 "Baloo 2",Nunito,sans-serif}
+.fichas p{margin:.3rem 0 0;font-size:.95rem}
