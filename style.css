@@ -50,6 +50,7 @@ figcaption{font-size:.85rem;color:var(--gris);margin-top:.45rem}
 .band.cta{background:var(--tinta);text-align:left}
 .band.cta p{margin:0}
 .band.cta .btn{background:var(--naranja);color:var(--tinta)}
+.band.cta .btn:hover{background:var(--crema);color:var(--tinta)}
 .faq h3{margin-top:1.3rem}
 /* tablas */
 .tabla{overflow-x:auto;margin:0 0 1.2rem}
@@ -83,6 +84,7 @@ tbody th{background:#FFEDD3;font-weight:800;width:14rem}
 /* pie */
 footer{background:var(--tinta);color:var(--crema);padding:2rem 0;margin-top:0}
 footer a{color:var(--naranja)}
+footer a:hover{color:#fff}
 footer ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;max-width:none;margin:0}
 footer p{max-width:none}
 @media (max-width:40rem){.top nav ul{gap:.1rem .9rem}.brand img{height:38px}tbody th{width:auto}}
