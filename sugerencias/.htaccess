@@ -1,0 +1,4 @@
+# Si el servidor rechaza un envío antes de que llegue al formulario (pasa cuando un campo lleva https://),
+# se muestra una página propia que dice qué hacer, en vez de la página en inglés del servidor.
+ErrorDocument 406 /sugerencias/no-paso.html
+ErrorDocument 403 /sugerencias/no-paso.html

@@ -20,6 +20,8 @@ jobs:
           test -f index.html
           test -f robots.txt
           test -f sitemap.xml
+          test -f sugerencias/.htaccess
+          php -l sugerencias/index.php
           echo "Páginas: $(find . -name index.html -not -path './.git/*' | wc -l)"
 
       - name: Armar paquete
@@ -31,4 +33,5 @@ jobs:
         with:
           name: ladra-mexico-sitio-${{ github.run_number }}
           path: paquete/
+          include-hidden-files: true
           retention-days: 30
