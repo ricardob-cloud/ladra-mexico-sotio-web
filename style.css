@@ -102,3 +102,20 @@ footer p{max-width:none}
 .fichas li{background:var(--papel);border:2px solid var(--tinta);border-radius:1rem 1rem 1rem .25rem;padding:.9rem 1rem}
 .fichas strong{display:block;font:800 1.2rem/1.2 "Baloo 2",Nunito,sans-serif}
 .fichas p{margin:.3rem 0 0;font-size:.95rem}
+
+/* menú y pie: enlaces de 44 px de alto en celular (v2.3) */
+@media (max-width:40rem){button.btn{min-height:44px}.top nav a,footer a{display:inline-flex;align-items:center;min-height:44px}.top nav ul,footer ul{gap:0 1.1rem}}
+
+/* formulario de sugerencias (v2.3) */
+.formulario{max-width:44rem}
+.formulario .campo{margin:0 0 1.2rem}
+.formulario label{display:block;font-weight:800;margin:0 0 .25rem}
+.formulario .ayuda{margin:0 0 .4rem;font-size:.95rem;color:var(--gris)}
+.formulario input,.formulario select,.formulario textarea{display:block;width:100%;min-height:44px;font:inherit;padding:.6rem .7rem;border:2px solid var(--tinta);border-radius:.6rem;background:var(--papel);color:var(--tinta)}
+.formulario textarea{min-height:10rem;resize:vertical}
+.formulario textarea:focus-visible{outline:3px solid var(--verde);outline-offset:2px}
+.formulario [aria-invalid=true]{border-color:#B42318}
+.formulario .error{margin:.35rem 0 0;color:#B42318;font-weight:800;font-size:.95rem}
+.formulario .btn{min-height:44px}
+.aviso-error{border-left:5px solid #B42318;background:#FDECEA;padding:.8rem 1rem;max-width:44rem;margin:0 0 1.2rem}
+.trampa{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
